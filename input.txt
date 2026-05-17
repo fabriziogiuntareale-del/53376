@@ -1,0 +1,10 @@
+formulario Inscripcion {
+    nombre: texto = "Carlos";
+    edad: numero = 22;
+    aprobado: booleano = falso;
+    legajo: numero;
+}
+
+
+
+

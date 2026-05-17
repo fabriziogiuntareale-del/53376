@@ -1,0 +1,4 @@
+formulario CargaDatos {
+    direccion texto = "San Martin 123";
+    estado: booleano verdadero;
+}

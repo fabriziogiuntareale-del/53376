@@ -1,0 +1,7 @@
+formulario PerfilUsuario {
+    nombre: texto = "Juan";
+    apellido: texto = "Garcia";
+    edad: numero = 25;
+    habilitado: booleano = falso;
+    telefono: numero;
+}

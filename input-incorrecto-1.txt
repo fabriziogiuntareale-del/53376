@@ -1,0 +1,4 @@
+formulario {
+    ciudad: texto = "Mendoza"
+    codigoPostal: numero = 5500;
+}

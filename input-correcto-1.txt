@@ -1,0 +1,5 @@
+formulario RegistroBasico {
+    usuario: texto = "admin";
+    contrasena: texto;
+    recordar: booleano = verdadero;
+}
